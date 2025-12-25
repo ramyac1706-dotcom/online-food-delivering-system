@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Food Ordering System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🍔 Online Food Ordering System</h1>
+
+<div class="menu">
+    <div class="item">
+        <h3>Burger</h3>
+        <p>₹120</p>
+        <button onclick="addToCart('Burger',120)">Add to Cart</button>
+    </div>
+
+    <div class="item">
+        <h3>Pizza</h3>
+        <p>₹250</p>
+        <button onclick="addToCart('Pizza',250)">Add to Cart</button>
+    </div>
+
+    <div class="item">
+        <h3>Dosa</h3>
+        <p>₹80</p>
+        <button onclick="addToCart('Dosa',80)">Add to Cart</button>
+    </div>
+</div>
+
+<h2>🛒 Cart</h2>
+<ul id="cart"></ul>
+<h3 id="total">Total: ₹0</h3>
+
+<button class="order-btn" onclick="placeOrder()">Place Order</button>
+
+<script src="script.js"></script>
+</body>
+</html>
